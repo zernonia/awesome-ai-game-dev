@@ -4,12 +4,13 @@
 
 > A curated list of AI tools for making games: 3D models, pixel art, textures, animation, sound, music, voice, NPCs and coding agents.
 
-227 tools, 212 of them open source and 47 with an MCP server. Prices, licenses and GitHub stars are checked against each tool's own page. This list is generated from [AI Game Vault](https://aigamevault.com), where every tool has a full comparison page, and it updates itself every week.
+240 tools, 212 of them open source and 48 with an MCP server. Prices, licenses and GitHub stars are checked against each tool's own page. This list is generated from [AI Game Vault](https://aigamevault.com), where every tool has a full comparison page, and it updates itself every week.
 
 **Legend:** `⭐ 12k` open source with GitHub stars · `free tier` hosted with a free plan · `MCP` has an MCP server your coding agent can drive.
 
 ## Contents
 
+- [AI game makers](#ai-game-makers)
 - [3D models](#3d-models)
 - [Sprites & pixel art](#sprites--pixel-art)
 - [Textures](#textures)
@@ -23,6 +24,30 @@
 - [Worlds & levels](#worlds--levels)
 - [MCP servers for game engines](#mcp-servers-for-game-engines)
 - [Guides](#guides)
+
+## AI game makers
+
+Describe a game, play it in the browser, share a link. Prompt-to-game platforms and AI-native engines. [All ai game makers tools compared](https://aigamevault.com/category/game-makers).
+
+### Prompt to game
+
+- [Rosebud](https://rosebud.ai) - Make browser games by chatting, no setup. `free tier · from $15/mo` [Compare](https://aigamevault.com/tools/rosebud).
+- [Spawn](https://www.spawn.co) - Describe a multiplayer 3D game to its AI, Savi, and share it as a link. `free` [Compare](https://aigamevault.com/tools/spawn).
+- [Tesana](https://tesana.com) - Chat a 2D or 3D game into existence, then share it or sell it. `free tier · from $25/mo` [Compare](https://aigamevault.com/tools/tesana).
+- [Astrocade](https://www.astrocade.com) - Wish a casual game into existence, then play and remix others. `free` [Compare](https://aigamevault.com/tools/astrocade).
+- [Google Playground](https://playground.google) - Google Labs experiment: prompt a 2D or 3D browser game, then share it or publish to a gallery. `free` [Compare](https://aigamevault.com/tools/google-playground).
+- [Websim](https://websim.com) - Prompt games and web toys, then remix them or take them multiplayer. `free tier` [Compare](https://aigamevault.com/tools/websim).
+- [PlayDrop](https://www.playdrop.ai) - Make 2D or 3D web games with AI and publish them to one link. `free tier` [Compare](https://aigamevault.com/tools/playdrop).
+- [Pixelfork](https://pixelfork.ai) - Prompt a game, publish it, and export Android builds. `free tier · from $15/mo` [Compare](https://aigamevault.com/tools/pixelfork).
+- [Crayon](https://usecrayon.ai) - Agents build the art, levels and mechanics; a QA agent playtests every build. `free tier` [Compare](https://aigamevault.com/tools/crayon).
+- [Makko AI](https://makko.ai) - Make 2D browser games from your own AI art: an Art Studio plus a Code Studio. `free tier` [Compare](https://aigamevault.com/tools/makko).
+- [Bitmagic](https://bitmagic.ai) - Prompt multiplayer 3D games and play them in the browser. `free tier` [Compare](https://aigamevault.com/tools/bitmagic).
+- [Moonlake AI](https://moonlake.ai) - World-model agent that builds 2D and 3D games from a chat. `free tier` [Compare](https://aigamevault.com/tools/moonlake).
+
+### AI engines
+
+- [Wanaka Studio](https://wanaka.app) - AI-native engine for 3D browser games: an agent plans, you refine in a visual editor. `free tier` [Compare](https://aigamevault.com/tools/wanaka).
+- [Summer Engine](https://www.summerengine.com) - Godot-compatible AI engine that builds a real game project you can export anywhere. `free tier · from $20/mo · MCP` [Compare](https://aigamevault.com/tools/summer-engine).
 
 ## 3D models
 
@@ -275,7 +300,6 @@ Agents and editor tools that write and run game code. [All code agents tools com
 
 - [Claude Code](https://claude.com/claude-code) - Agentic coding that builds whole games from prompts. `paid · from $20/mo · MCP` [Compare](https://aigamevault.com/tools/claude-code).
 - [Grok Build (formerly Cursor)](https://grok.com/build) - The Cursor AI code editor, now part of xAI’s Grok Build. `free tier · from $8/mo · MCP` [Compare](https://aigamevault.com/tools/cursor).
-- [Rosebud](https://rosebud.ai) - Make browser games by chatting, no setup. `free tier · from $15/mo` [Compare](https://aigamevault.com/tools/rosebud).
 
 ### Coding agents
 
